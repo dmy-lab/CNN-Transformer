@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3f6a7206-1a64-46c7-ac5e-ae3126228e8d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/CNN-Transformer.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/data/batch1.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/data/batch10.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/data/batch2.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/data/batch3.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/data/batch4.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/data/batch5.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/data/batch6.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/data/batch7.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/data/batch8.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/data/batch9.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/logs/.gitkeep" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/models/.gitkeep" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/attention_similarly.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/evaluate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/evaluate_base_residual.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/evaluate_no_aug.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/evaluate_remove_transformer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/finetune.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/finetune_base_residual.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/finetune_no_aug.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/finetune_remove_transformer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/model_base_residual.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/model_remove_transformer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/new_model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/process.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/test_similarly.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/train.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/train_base_residual.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/train_no_aug.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/train_remove_transformer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/attention_similarly.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/evaluate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/evaluate_base_residual.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/evaluate_no_aug.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/evaluate_remove_transformer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/finetune.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/finetune_base_residual.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/finetune_no_aug.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/finetune_remove_transformer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/model_base_residual.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/model_remove_transformer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/process.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/test_similarly.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/train.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/train_base_residual.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/train_no_aug.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/train_remove_transformer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/data/batch1.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/data/batch10.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/data/batch2.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/data/batch3.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/data/batch4.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/data/batch5.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/data/batch6.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/data/batch7.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/data/batch8.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/data/batch9.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/logs/.gitkeep" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/models/.gitkeep" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/src_cnn_transformer_cqu/attention_similarly.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/src_cnn_transformer_cqu/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/src_cnn_transformer_cqu/evaluate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/src_cnn_transformer_cqu/finetune.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/src_cnn_transformer_cqu/model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/src_cnn_transformer_cqu/new_model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/src_cnn_transformer_cqu/process.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/src_cnn_transformer_cqu/test_similarly.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/src_cnn_transformer_uci/attention_similarly.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/src_cnn_transformer_uci/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/src_cnn_transformer_uci/evaluate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/src_cnn_transformer_uci/finetune.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/src_cnn_transformer_uci/model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/src_cnn_transformer_uci/process.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experment2/src_cnn_transformer_uci/test_similarly.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5
+}]]></component>
+  <component name="ProjectId" id="3CHv7zuWVtjAUOqVAzealyDddrg" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "D:/project/python/CNN-Transformer/experment1/models"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\project\python\CNN-Transformer\experment1\models" />
+      <recent name="D:\project\python\CNN-Transformer\experment1\logs" />
+      <recent name="D:\project\python\CNN-Transformer\experment2\models" />
+      <recent name="D:\project\python\CNN-Transformer\experment2\logs" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-f2b7a9f6281b-6e1f45a539f7-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.29346.142" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3f6a7206-1a64-46c7-ac5e-ae3126228e8d" name="Changes" comment="" />
+      <created>1776055146452</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1776055146452</updated>
+    </task>
+    <servers />
+  </component>
+</project>
