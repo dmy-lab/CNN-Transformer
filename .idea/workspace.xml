@@ -4,34 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3f6a7206-1a64-46c7-ac5e-ae3126228e8d" name="Changes" comment="代码提交">
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/attention_similarly_removeV_softmax.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/attention_similarly_total.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/evaluate_attention_removeV_softmax.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/evaluate_remove_cnn.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/evaluate_total.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/finetune_attention_removeV_softmax.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/finetune_remove_cnn.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/finetune_total.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/model_remove_cnn.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/train_attention_removeV_softmax.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/train_remove_cnn.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/train_total.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/attention_similarly_removeV_softmax.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/attention_similarly_total.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/evaluate_attention_removeV_softmax.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/evaluate_remove_cnn.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/evaluate_total.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/finetune_attention_removeV_softmax.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/finetune_remove_cnn.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/finetune_total.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/model_remove_cnn.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/test_similarly_removeV_softmax.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/test_similarly_total.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/train_attention_removeV_softmax.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/train_remove_cnn.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/train_total.py" afterDir="false" />
+    <list default="true" id="3f6a7206-1a64-46c7-ac5e-ae3126228e8d" name="Changes" comment="新增消融实验">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/evaluate.py" beforeDir="false" afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_cqu/evaluate.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/evaluate.py" beforeDir="false" afterPath="$PROJECT_DIR$/experment1/src_cnn_transformer_uci/evaluate.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/experment2/src_cnn_transformer_cqu/evaluate.py" beforeDir="false" afterPath="$PROJECT_DIR$/experment2/src_cnn_transformer_cqu/evaluate.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/experment2/src_cnn_transformer_uci/evaluate.py" beforeDir="false" afterPath="$PROJECT_DIR$/experment2/src_cnn_transformer_uci/evaluate.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -102,11 +80,20 @@
       <option name="project" value="LOCAL" />
       <updated>1776059124914</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="新增消融实验">
+      <option name="closed" value="true" />
+      <created>1778491573025</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1778491573025</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="代码提交" />
-    <option name="LAST_COMMIT_MESSAGE" value="代码提交" />
+    <MESSAGE value="新增消融实验" />
+    <option name="LAST_COMMIT_MESSAGE" value="新增消融实验" />
   </component>
 </project>

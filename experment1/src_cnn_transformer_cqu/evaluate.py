@@ -64,13 +64,32 @@ def run_evaluate():
 
         # 拿到测试集所有数据
         inputs, labels = process_data(f"s{batch}.csv")
-        total_acc = 0
+        # total_acc = 0
+        # for j in range(config.AVG_EPOCHS):
+        #     # 拿出参考样本
+        #     data_dict = select_fine_sample(inputs, labels)
+        #     acc = evaluate(model,attention_model,inputs, labels,batch,data_dict)
+        #     total_acc += acc
+        # print(f"第{batch}批平均准确率: {total_acc/config.AVG_EPOCHS:.4f}")
+        acc_list = []
+
         for j in range(config.AVG_EPOCHS):
             # 拿出参考样本
             data_dict = select_fine_sample(inputs, labels)
-            acc = evaluate(model,attention_model,inputs, labels,batch,data_dict)
-            total_acc += acc
-        print(f"第{batch}批平均准确率: {total_acc/config.AVG_EPOCHS:.4f}")
+            acc = evaluate(model, attention_model, inputs, labels, batch, data_dict)
+            # 【修改2】将每次得到的 acc 添加到列表中
+            acc_list.append(acc)
+
+        # 【修改3】将列表转换为 tensor (或者使用 numpy) 进行统计计算
+        if acc_list:
+            acc_tensor = torch.tensor(acc_list)
+            mean_acc = torch.mean(acc_tensor).item()
+            # ddof=1 表示计算样本标准差（分母为 N-1），这在实验统计中更常用
+            std_acc = torch.std(acc_tensor, unbiased=True).item()
+
+            print(f"第{batch}批平均准确率: {mean_acc:.4f} ± {std_acc:.4f}")
+        else:
+            print(f"第{batch}批未获得有效评估结果")
 
 
 if __name__ == '__main__':
