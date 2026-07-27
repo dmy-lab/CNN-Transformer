@@ -37,7 +37,7 @@ Mengyang Dong · Jie Sun
 ### CNN-Transformer 嵌入模块
 
 <p align="center">
-  <img src="assets/embedding-module.png" alt="CNN-Transformer embedding module" width="820">
+  <img src="[assets/embedding-module.png](https://github.com/dmy-lab/CNN-Transformer/issues/1#issue-4984737705)" alt="CNN-Transformer embedding module" width="820">
 </p>
 
 <p align="center"><em>Figure 2. Parallel residual CNN-Transformer feature embedding module.</em></p>
