@@ -25,7 +25,7 @@ Mengyang Dong · Jie Sun
 ## 整体框架
 
 <p align="center">
-  <img src="assets/framework-overview.png" alt="Overall framework" width="100%">
+  <img src="https://private-user-images.githubusercontent.com/217921859/626939337-66031e34-5da9-4a06-952c-04018d58395f.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODUxMzE2MTksIm5iZiI6MTc4NTEzMTMxOSwicGF0aCI6Ii8yMTc5MjE4NTkvNjI2OTM5MzM3LTY2MDMxZTM0LTVkYTktNGEwNi05NTJjLTA0MDE4ZDU4Mzk1Zi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwNzI3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDcyN1QwNTQ4MzlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yYjI0MDc0OWY2N2ZmMjJlM2IwODEyYjFkM2M0ZTVmY2VjMDBjN2I1MDkyYzI3MzZkNWIwNjU0MDE0YzBlNTVkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.hUZBWo8_woNHi5WKbWvIRLu47r9Nx5cmKeohQ5CrxaA" alt="Overall framework" width="100%">
 </p>
 
 <p align="center"><em>Figure 1. Few-shot electronic nose drift compensation framework based on parallel CNN-Transformer embedding and lightweight pure-scaled multi-head attention metric.</em></p>
@@ -37,7 +37,7 @@ Mengyang Dong · Jie Sun
 ### CNN-Transformer 嵌入模块
 
 <p align="center">
-  <img src="https://github.com/dmy-lab/CNN-Transformer/issues/1#issue-4984737705" alt="CNN-Transformer embedding module" width="820">
+  <img src="https://private-user-images.githubusercontent.com/217921859/626943059-04f9802f-b8f1-45cd-9495-b2daeda209c1.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODUxMzE3OTgsIm5iZiI6MTc4NTEzMTQ5OCwicGF0aCI6Ii8yMTc5MjE4NTkvNjI2OTQzMDU5LTA0Zjk4MDJmLWI4ZjEtNDVjZC05NDk1LWIyZGFlZGEyMDljMS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwNzI3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDcyN1QwNTUxMzhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mZDU0ZjdmYzczNTJiNTJiNjk1NTg0N2Y1YWUzOGNhNjE2MzEzMTIzMmJiMDIzNzk0MjJjMTMzZWEwZGNmN2Y0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.DKzHUfYu3Ijxb-zVyKlBpltLcRvR1BIqRersCvi5u6M" alt="CNN-Transformer embedding module" width="820">
 </p>
 
 <p align="center"><em>Figure 2. Parallel residual CNN-Transformer feature embedding module.</em></p>
@@ -53,7 +53,7 @@ Mengyang Dong · Jie Sun
 ### 纯缩放多头注意力度量模块
 
 <p align="center">
-  <img src="assets/metric-module.png" alt="Pure-scaled multi-head attention metric module" width="100%">
+  <img src="https://private-user-images.githubusercontent.com/217921859/626943940-f3d06aa2-8b5a-48ac-9221-73ea930a5f23.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODUxMzE4MjAsIm5iZiI6MTc4NTEzMTUyMCwicGF0aCI6Ii8yMTc5MjE4NTkvNjI2OTQzOTQwLWYzZDA2YWEyLThiNWEtNDhhYy05MjIxLTczZWE5MzBhNWYyMy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwNzI3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDcyN1QwNTUyMDBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mZjAyZjUxOTc0NDVlNWZkNzEwMGRjYTE3ZWI4M2QzZTI5MjQ4YjQ4NmRkZGRiZjM1ZjI3MjE0ZmJiNTEzYzk0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.HOAbyAvWbirruEpd3TZN68YR_U2e2L_Sx56t6mJfr_k" alt="Pure-scaled multi-head attention metric module" width="100%">
 </p>
 
 <p align="center"><em>Figure 3. Pure-scaled multi-head attention metric module.</em></p>
